@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+  command = "echo 'Maxtreme static web app ready'"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "origin"

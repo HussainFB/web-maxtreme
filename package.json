@@ -1,0 +1,11 @@
+{
+  "name": "maxtreme-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Maxtreme Movies & TV web app — pure AMOLED black & crimson theme, TMDB v3 paginated catalog, sandboxed BingeAPI player, Library (Watchlist & History), and Anime coming-soon hub.",
+  "scripts": {
+    "dev": "npx --yes serve -l 3000 .",
+    "start": "npx --yes serve -l 3000 ."
+  },
+  "keywords": ["streaming", "movies", "tv", "tmdb", "bingeapi", "amoled"]
+}
